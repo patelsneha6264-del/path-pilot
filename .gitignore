@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+.pydeps/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cached / Generated Large Artifacts (keep sample CSVs and folder placeholders)
+data/raw/*.graphml
+data/raw/*.gpkg
+data/processed/*.npy
+data/processed/*.pkl
+models_saved/*.joblib
+models_saved/*.pt
+models_saved/*.json
+outputs/routes/*
+outputs/charts/*
+outputs/tables/*
+!outputs/**/.gitkeep
+!data/**/.gitkeep
+!models_saved/.gitkeep
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit secrets
+.streamlit/secrets.toml
